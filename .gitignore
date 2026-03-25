@@ -1,0 +1,52 @@
+# MacOS
+.DS_Store
+
+# IntelliJ / VSCode / Eclipse
+.idea/
+.vscode/
+*.swp
+*.iml
+.project
+.classpath
+.settings/
+
+# Java / Maven (Backend)
+**/target/
+*.jar
+*.war
+*.ear
+*.class
+.mvn/
+mvnw
+mvnw.cmd
+
+# Python (AI Engine)
+**/__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+env/
+venv/
+.venv/
+env.bak/
+venv.bak/
+
+# Node.js / Next.js (Frontend)
+**/node_modules/
+npm-debug.log
+yarn-error.log
+.pnp
+.pnp.js
+**/.next/
+out/
+build/
+.vercel
+*.tsbuildinfo
+
+# Secrets & Environment
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
